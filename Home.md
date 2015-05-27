@@ -1,1 +1,3 @@
-Welcome to the ue-handbook wiki!
+Urban Exploration Handbook
+***
+
